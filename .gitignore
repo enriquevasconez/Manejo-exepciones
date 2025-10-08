@@ -1,0 +1,23 @@
+﻿# Archivos de compilación
+bin/
+obj/
+
+# Archivos de usuario de Visual Studio
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+
+# Archivos de configuración de VS Code
+.vscode/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Archivos de test
+TestResults/
+
+# Configuraciones locales o sensibles (opcional)
+*.env
+appsettings.Development.json
